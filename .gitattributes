@@ -1,0 +1,5 @@
+# Managed by secret-git — encrypt all repository files except Git/secret-git metadata
+* filter=secret-git diff=secret-git
+.gitattributes !filter !diff
+.gitignore !filter !diff
+.secret-git/** !filter !diff
